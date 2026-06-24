@@ -1,0 +1,8 @@
+.pixel-time {
+  font-family: var(--font-pixel), ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: 0;
+  text-shadow:
+    0 0 14px rgba(97, 244, 255, 0.45),
+    0 0 42px rgba(97, 244, 255, 0.18);
+  image-rendering: pixelated;
+}

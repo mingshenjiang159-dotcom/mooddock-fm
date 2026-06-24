@@ -1,0 +1,10 @@
+.next
+node_modules
+.npm-cache
+dist
+coverage
+.env
+.env.local
+api.txt
+*.log
+.DS_Store
